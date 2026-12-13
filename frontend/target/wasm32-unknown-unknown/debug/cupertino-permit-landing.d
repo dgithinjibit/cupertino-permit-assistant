@@ -1,0 +1,1 @@
+/workspaces/cupertino-permit-assistant/frontend/target/wasm32-unknown-unknown/debug/cupertino-permit-landing.wasm: /workspaces/cupertino-permit-assistant/frontend/build.rs /workspaces/cupertino-permit-assistant/frontend/src/main.rs
